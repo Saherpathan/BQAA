@@ -1,0 +1,10 @@
+{
+  "name": "Agentic Analytics Dashboard",
+  "description": "Professional BigQuery-powered dashboard for monitoring agentic usage, task completion, and performance metrics across disparate BQ datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "BigQuery Integration",
+    "Real-time Analytics",
+    "Multi-tenant Configuration"
+  ]
+}
